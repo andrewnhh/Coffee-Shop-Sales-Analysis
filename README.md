@@ -8,7 +8,7 @@ This project simulates a multi-location coffee shop chain wants to understand sa
 
 1. Identify revenue drivers from across stores, time, and products
 2. Understand customer purchashing patterns
-3. Optimmize menu composition and pricing
+3. Optimize menu composition and pricing
 4. Improve operational efficiency (staffing, peak-hour readiness)
 
 ## **Business Question**
